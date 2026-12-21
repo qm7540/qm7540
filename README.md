@@ -1,6 +1,6 @@
 # Mohammed Miah
 
-I'm interested in machine learning, mainly reinforcement learning and NLP. I like building the whole thing: the environment or data pipeline, the model, and the evaluation that tells me whether it actually worked.
+I'm interested in AI and machine learning, mainly reinforcement learning and NLP. I like building the whole thing: the environment or data pipeline, the model, and the evaluation that tells me whether it actually worked.
 
 ### Projects
 
